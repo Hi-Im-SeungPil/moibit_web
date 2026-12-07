@@ -1,0 +1,45 @@
+.coin-list {
+  list-style: none; /* 앞에 붙는 점 제거 */
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+.coin-row {
+  display: flex; /* Row */
+  align-items: center; /* 세로 가운데 정렬 */
+  padding: 8px 10px; /* 위아래 8, 좌우 10 */
+  border-bottom: 1px solid #f0f2f5;
+  font-size: 14px;
+}
+
+.coin-row > * {
+  flex: 0.85;
+  text-align: right;
+}
+
+.coin-row > :first-child {
+  flex: 1.4;
+  text-align: left;
+}
+
+.coin-row > :last-child {
+  flex: 1.1;
+}
+
+.coin-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.coin-symbol {
+  font-size: 11px;
+  color: #737985;
+}
+
+.rise {
+  color: #e23744;
+}
+.fall {
+  color: #1e6fe0;
+}

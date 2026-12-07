@@ -1,0 +1,11 @@
+* {
+  /* width를 padding과 테두리까지 포함한 크기로 계산해라 라는 뜻. */
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #17191f;
+  font-family: sans-serif;
+}
