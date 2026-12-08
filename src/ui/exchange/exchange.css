@@ -66,3 +66,34 @@
 .fall {
   color: #1e6fe0;
 }
+
+/* sort section */
+.coin-sort-section {
+  display: flex;
+  background-color: #ffffff;
+  padding: 6px 10px;
+  border-bottom: 1px solid #f0f2f5;
+  color: #737985;
+}
+
+.coin-sort-section > * {
+  display: flex;
+  flex: 0.85;
+  align-items: center;
+  gap: 4px;
+  justify-content: flex-end;
+  background-color: transparent;
+  outline: none;
+  border: none;
+}
+
+.coin-sort-section > :first-child {
+  display: flex;
+  flex: 1.4;
+  text-align: center;
+  justify-content: center;
+}
+
+.coin-sort-section > :last-child {
+  flex: 1.1;
+}

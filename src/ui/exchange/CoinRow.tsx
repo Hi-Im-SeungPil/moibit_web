@@ -1,4 +1,4 @@
-import type { Coin } from "../../core/model/coin";
+import type { Coin } from "../../core/domain/coin";
 
 function CoinRow({ coin }: { coin: Coin }) {
   const changeClass =
@@ -10,7 +10,9 @@ function CoinRow({ coin }: { coin: Coin }) {
         <div className="coin-name">{coin.name}</div>
         <div className="coin-symbol">{coin.symbol}</div>
       </div>
-      <span className={changeClass}>{coin.price.toLocaleString("ko-KR")}</span>
+      <span className={changeClass}>
+        {coin.price.toLocaleString("ko-KR", { maximumFractionDigits: 8 })}
+      </span>
       <span className={changeClass}>{coin.changeRate.toFixed(2)}%</span>
       <span>
         {Math.round(coin.volume24h / 1_000_000).toLocaleString("ko-KR")} 백만

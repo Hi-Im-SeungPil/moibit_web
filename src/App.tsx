@@ -1,4 +1,4 @@
-import ExchangeScreen from "../ui/exchange/ExchangeScreen";
+import ExchangeScreen from "./ui/exchange/ExchangeScreen";
 
 function App() {
   return <ExchangeScreen />;
