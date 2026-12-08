@@ -37,6 +37,29 @@
   color: #737985;
 }
 
+.coin-search-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 16px;
+  padding: 0px 14px;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.coin-search {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px 0px;
+  background-color: transparent;
+  font-size: 16px;
+}
+
+.coin-search::placeholder {
+  color: #737985;
+}
+
 .rise {
   color: #e23744;
 }
